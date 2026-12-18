@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Nannati">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Full-stack+app+developer;Flutter+%C2%B7+.NET+%C2%B7+Chrome+extensions;Information+Systems+Engineering+%40+SAU" alt="Full-stack app developer · Flutter · .NET · Chrome extensions · Information Systems Engineering @ SAU" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Full-stack+app+developer;Mobile+%C2%B7+Web+%C2%B7+Desktop+apps;Flutter+%C2%B7+ASP.NET+Core+%C2%B7+Node.js+%C2%B7+Python;Information+Systems+Engineering+%40+SAU" alt="Full-stack app developer · Mobile, web and desktop apps · Flutter, ASP.NET Core, Node.js, Python · Information Systems Engineering @ SAU" />
   </a>
 </p>
 
