@@ -1,5 +1,11 @@
 # Hi, I'm Natnael 👋
 
+<p align="center">
+  <a href="https://github.com/Nannati">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Full-stack+app+developer;Flutter+%C2%B7+.NET+%C2%B7+Chrome+extensions;Information+Systems+Engineering+%40+SAU" alt="Full-stack app developer · Flutter · .NET · Chrome extensions · Information Systems Engineering @ SAU" />
+  </a>
+</p>
+
 Information Systems Engineering student at **Sakarya University** in Türkiye. I build apps end to end, from the database to the screen: **mobile apps in Flutter**, **web apps with ASP.NET Core and Node.js**, **desktop apps in C#**, and browser extensions that fix tools my classmates and I use every day.
 
 - 🧩 My Chrome extension **[BetterSABIS](https://chromewebstore.google.com/detail/bettersabis/gkjmojpampankipabaodcjinmippbhjn)** is live on the Chrome Web Store
