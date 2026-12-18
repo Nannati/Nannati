@@ -69,7 +69,7 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nannati&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true&amp;hide_rank=true" alt="Nannati's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nannati&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide_rank=true" alt="Nannati's GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nannati&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" alt="Nannati's most used languages" />
 </p>
 
