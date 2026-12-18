@@ -66,12 +66,25 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
   <img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
 </p>
 
-## 🔥 GitHub Streak
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nannati&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true&amp;hide_rank=true" alt="Nannati's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nannati&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" alt="Nannati's most used languages" />
+</p>
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=Nannati&theme=github-dark-blue&hide_border=true" alt="GitHub streak stats for Nannati" />
+    <img src="https://streak-stats.demolab.com/?user=Nannati&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub streak stats for Nannati" />
   </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nannati/Nannati/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nannati/Nannati/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Nannati/Nannati/output/github-snake-dark.svg" alt="Snake eating Nannati's contribution graph" />
+  </picture>
 </p>
 
 ## 🚀 Featured projects
