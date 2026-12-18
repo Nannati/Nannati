@@ -1,29 +1,64 @@
 # Hi, I'm Natnael 👋
 
-Information Systems Engineering student at **Sakarya University** in Türkiye. I build web apps with **ASP.NET Core**, desktop apps in **C#**, and browser extensions that fix tools my classmates and I use every day.
+Information Systems Engineering student at **Sakarya University** in Türkiye. I build apps end to end, from the database to the screen: **mobile apps in Flutter**, **web apps with ASP.NET Core and Node.js**, **desktop apps in C#**, and browser extensions that fix tools my classmates and I use every day.
 
 - 🧩 My Chrome extension **[BetterSABIS](https://chromewebstore.google.com/detail/bettersabis/gkjmojpampankipabaodcjinmippbhjn)** is live on the Chrome Web Store
+- 📱 Currently building a mobile app with **Flutter + Supabase**
 - 🎓 Getting ready for my graduation project
-- 💬 Ask me about C#/.NET, ASP.NET Core MVC, Entity Framework Core, or Chrome extensions
+- 💬 Ask me about Flutter, C#/.NET, ASP.NET Core, SQL Server, Python, or Chrome extensions
 
-## 🛠️ Tech stack
+## 📦 What I build
 
-**Languages**
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+| | Platform | How I build it |
+|---|---|---|
+| 📱 | **Mobile apps** | Flutter & Dart, Supabase backend, offline storage, maps (OpenStreetMap) |
+| 🌐 | **Web apps** | ASP.NET Core MVC with EF Core and Identity; Node.js + Express REST APIs; plain HTML/CSS/JS front ends |
+| 🖥️ | **Desktop apps** | C# with WPF and Windows Forms |
+| 🗄️ | **Databases** | SQL Server design with constraints, views, stored procedures and triggers; PostgreSQL via Supabase |
+| 🧩 | **Browser extensions** | Chrome Manifest V3, published on the Chrome Web Store |
+| 🤖 | **AI & algorithms** | Python: search algorithms (informed/uninformed), minimax with alpha-beta pruning, fuzzy logic, graph algorithms like Dijkstra |
+| 📊 | **Data analysis** | Python with pandas, NumPy, Matplotlib and Seaborn in Jupyter notebooks |
+| 🧱 | **Core CS** | Object-oriented design, data structures in C++, unit testing |
+| 🔌 | **Networking** | Network design and configuration in Cisco Packet Tracer |
 
-**Frameworks & tools**
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+## 💻 Tech Stack
+
+### Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,py,cs,cpp,dart&perline=8" alt="Languages" />
+</p>
+
+### Frontend & Mobile
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,flutter&perline=8" alt="Frontend & Mobile" />
+</p>
+
+### Backend & Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,supabase,postgres&perline=8" alt="Backend & Databases" />
+</p>
+
+### DevOps & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,windows&perline=8" alt="DevOps & Tools" />
+</p>
+
+### Also working with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core" />
+  <img src="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white" alt="WPF" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
+</p>
 
 ## 🚀 Featured projects
 
