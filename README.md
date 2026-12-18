@@ -60,6 +60,14 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
   <img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
 </p>
 
+## 🔥 GitHub Streak
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=Nannati&theme=github-dark-blue&hide_border=true" alt="GitHub streak stats for Nannati" />
+  </a>
+</p>
+
 ## 🚀 Featured projects
 
 | Project | What it is | Built with |
