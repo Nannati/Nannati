@@ -6,26 +6,20 @@
   </a>
 </p>
 
-Information Systems Engineering student at **Sakarya University** in Türkiye. I build apps end to end, from the database to the screen: **mobile apps in Flutter**, **web apps with ASP.NET Core and Node.js**, **desktop apps in C#**, and browser extensions that fix tools my classmates and I use every day.
+Information Systems Engineering student at **Sakarya University** in Türkiye. I build apps end to end, from the database to the screen.
 
 - 🧩 My Chrome extension **[BetterSABIS](https://chromewebstore.google.com/detail/bettersabis/gkjmojpampankipabaodcjinmippbhjn)** is live on the Chrome Web Store
 - 📱 Currently building a mobile app with **Flutter + Supabase**
 - 🎓 Getting ready for my graduation project
-- 💬 Ask me about Flutter, C#/.NET, ASP.NET Core, SQL Server, Python, or Chrome extensions
 
 ## 📦 What I build
 
-| | Platform | How I build it |
-|---|---|---|
-| 📱 | **Mobile apps** | Flutter & Dart, Supabase backend, offline storage, maps (OpenStreetMap) |
-| 🌐 | **Web apps** | ASP.NET Core MVC with EF Core and Identity; Node.js + Express REST APIs; plain HTML/CSS/JS front ends |
-| 🖥️ | **Desktop apps** | C# with WPF and Windows Forms |
-| 🗄️ | **Databases** | SQL Server design with constraints, views, stored procedures and triggers; PostgreSQL via Supabase |
-| 🧩 | **Browser extensions** | Chrome Manifest V3, published on the Chrome Web Store |
-| 🤖 | **AI & algorithms** | Python: search algorithms (informed/uninformed), minimax with alpha-beta pruning, fuzzy logic, graph algorithms like Dijkstra |
-| 📊 | **Data analysis** | Python with pandas, NumPy, Matplotlib and Seaborn in Jupyter notebooks |
-| 🧱 | **Core CS** | Object-oriented design, data structures in C++, unit testing |
-| 🔌 | **Networking** | Network design and configuration in Cisco Packet Tracer |
+| Area | How I build it |
+|---|---|
+| 📱 **Mobile** | Flutter apps with a Supabase backend and maps |
+| 🌐 **Web** | ASP.NET Core MVC and Node.js + Express REST APIs |
+| 🖥️ **Desktop** | C# with WPF and Windows Forms |
+| 🤖 **AI & data** | Python: search algorithms, minimax, fuzzy logic, pandas |
 
 ## 💻 Tech Stack
 
