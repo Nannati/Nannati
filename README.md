@@ -1,4 +1,4 @@
-# Hi, I'm Natnael 👋
+# Hi, I'm Natnael Nigussu👋
 
 <p align="center">
   <a href="https://github.com/Nannati">
