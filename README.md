@@ -17,7 +17,7 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
 | Area | How I build it |
 |---|---|
 | 📱 **Mobile** | Flutter apps with a Supabase backend and maps |
-| 🌐 **Web** | ASP.NET Core MVC and Node.js + Express REST APIs |
+| 🌐 **Web** | ASP.NET Core MVC with Razor views, and Node.js + Express REST APIs |
 | 🖥️ **Desktop** | C# with WPF and Windows Forms |
 | 🤖 **AI & data** | Python: search algorithms, minimax, fuzzy logic, pandas |
 
@@ -52,6 +52,7 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
 <p align="center">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core" />
+  <img src="https://img.shields.io/badge/Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Razor" />
   <img src="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white" alt="WPF" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
