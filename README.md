@@ -44,7 +44,7 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
 ### DevOps & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,figma,androidstudio,windows&perline=8" alt="DevOps & Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,figma,androidstudio&perline=8" alt="DevOps & Tools" />
 </p>
 
 ### Also working with
