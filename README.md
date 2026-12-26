@@ -38,7 +38,7 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
 ### Backend & Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,supabase,postgres&perline=8" alt="Backend & Databases" />
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,supabase,firebase,postgres&perline=8" alt="Backend & Databases" />
 </p>
 
 ### DevOps & Tools
@@ -93,5 +93,10 @@ Information Systems Engineering student at **Sakarya University** in Türkiye. I
 
 ## 📫 Get in touch
 
-<!-- Add LinkedIn here, e.g. [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE) -->
-Open an issue on any of my repos, or reach me through the links on my profile.
+<p align="center">
+  <a href="mailto:nigussunatnael1996@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:nigussunatnael1996@gmail.com">nigussunatnael1996@gmail.com</a>
+</p>
